@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "arctictimedb"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "arcticdb",
+    "pandas",
+]
+
+[project.optional-dependencies]
+notebook = [
+    "jupyter",
+    "matplotlib",
+    "ipywidgets",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["arctictimedb"]
